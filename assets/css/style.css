@@ -1,0 +1,116 @@
+body {
+    display: flex;
+    justify-content: center; 
+    align-items: center;     
+    height: 100vh;           
+    margin: 0;               
+}
+
+.boxTareas {
+    background-color: gainsboro;
+    padding: 1rem;
+    border: solid 1px;
+    width: 50%;
+}
+
+h3 {
+    font-weight: 600;
+    font-size: 30px;
+    color: purple;
+    margin: 0;
+}
+
+span {
+    color: purple;
+    font-weight: 600;
+}
+
+.pa {
+    color: black;
+}
+
+.pr {
+    color: green;
+}
+
+p {
+    font-weight: 600;
+}
+
+.boxItemsTareas {
+    display: flex;
+    gap: 1.5rem;
+    justify-content: center;
+    margin-left: -9.5rem;
+}
+
+#nuevaTarea {
+    height: 25px;
+    width: 30rem;
+}
+
+#agregarTarea {
+    border: none;
+    padding: 7px;
+    background-color: green;
+    color: #fff;
+    font-weight: bold;
+    border-radius: 5px;
+    cursor: pointer;
+    width: 9rem;
+    margin-left: 2rem;
+    transition: transform .2s ease-in;
+}
+
+#agregarTarea:hover {
+    transform: scale(1.05);
+    color: black;
+    background-color: greenyellow;
+}
+
+.btn-eliminar {
+    background-color: #ff4d4d; 
+    color: white;              
+    border: none;              
+    border-radius: 5px;        
+    padding: 5px 10px;         
+    cursor: pointer;           
+    font-weight: bold;         
+    margin-left: 10px;         
+    transition: background 0.3s;
+}
+
+.btn-eliminar:hover {
+    background-color: #e60000; 
+}
+
+#listaDeTareas {
+    display: table;
+    width: 70%;
+    border-collapse: collapse; 
+    list-style: none; 
+    padding: 0;
+    margin: 0;
+    float: right;
+}
+
+#listaDeTareas li {
+    display: table-row;
+    border-bottom: 1px solid #ccc; 
+    padding: 5px 0;
+}
+
+#listaDeTareas li span, 
+#listaDeTareas li p, 
+#listaDeTareas li input, 
+#listaDeTareas li button {
+    display: table-cell;
+    padding: 5px 10px;
+    vertical-align: middle;
+}
+
+#listaDeTareas li input,
+#listaDeTareas li button {
+    text-align: center;
+    width: 50px; 
+}
